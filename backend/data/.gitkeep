@@ -1,0 +1,1 @@
+# This file ensures the directory structure is preserved in Git while excluding local SQLite databases.
