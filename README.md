@@ -78,16 +78,6 @@ The implementation includes:
 
 ---
 
-## AI Module (Pulmo)
-
-The **Pulmo** submodule contains the deep learning pipeline, developed and versioned independently.
-
-| Resource | Link |
-|----------|------|
-| GitHub Repository | [ariyulistanbul/Pulmo](https://github.com/ariyulistanbul/Pulmo) |
-| HuggingFace Model | [ariyul/Pulmo](https://huggingface.co/ariyul/Pulmo) |
-| Location in repo | `ai/Pulmo` (Git submodule) |
-
 ### Pipeline
 
 | Stage | Model | Task |
