@@ -31,9 +31,9 @@ RUN apt-get update && apt-get install -y --no-install-recommends \
 
 WORKDIR /app
 
-# 1. Install CPU-only PyTorch first (avoids multi-GB GPU libraries)
+# 1. Install CPU PyTorch (supports both x86_64 and ARM64 aarch64)
 RUN pip install --no-cache-dir --upgrade pip && \
-    pip install --no-cache-dir torch --index-url https://download.pytorch.org/whl/cpu
+    pip install --no-cache-dir torch --extra-index-url https://download.pytorch.org/whl/cpu
 
 # 2. Install Python requirements
 COPY backend/ai_service/requirements.txt ./ai_service_req.txt
